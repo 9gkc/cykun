@@ -1,51 +1,51 @@
-# سياسة الخصوصية — CyKun Reader
+# Privacy Policy — CyKun Reader
 
-آخر تحديث: 2026-12-20
+Last updated: 2026-12-20
 
-## نظرة عامة
+## Overview
 
-CyKun Reader تطبيق مكتبة أكاديمية عربية لطلاب الأمن السيبراني. صُمم التطبيق ليعمل بأقل قدر من البيانات، ولا يتطلب حساباً شخصياً.
+CyKun Reader is an Arabic academic library app for cybersecurity students. It is designed to work with minimal data and does not require a personal account.
 
-## البيانات التي لا نجمعها
+## Data We Do Not Collect
 
-- لا نطلب تسجيل دخول أو حساب طالب.
-- لا نجمع الاسم أو البريد الإلكتروني أو رقم الهاتف أو جهة الاتصال أو الموقع الجغرافي.
-- لا نستخدم إعلانات ولا أدوات تتبع أو تحليلات شخصية.
+- We do not ask for sign-in or a student account.
+- We do not collect your name, email address, phone number, contacts, or location.
+- We do not use ads, tracking tools, or personal analytics.
 
-## البيانات المخزنة على جهازك
+## Data Stored on Your Device
 
-تبقى البيانات التالية محلية على جهازك فقط:
+The following data stays locally on your device only:
 
-- تقدم القراءة وآخر صفحة قرأتها.
-- ملفات PDF التي تحفظها للقراءة دون اتصال.
-- عمليات البحث الأخيرة وإعدادات المظهر.
-- النسخ الاحتياطية المحلية ورموزها.
+- Reading progress and the last page you read.
+- PDF files you save for offline reading.
+- Recent searches and appearance settings.
+- Local backups and their codes.
 
-يمكنك حذف ملفات PDF المحفوظة أو النسخ الاحتياطية من داخل التطبيق في أي وقت.
+You can delete saved PDF files or backups from inside the app at any time.
 
-## الوصول إلى الشبكة
+## Network Access
 
-يتصل التطبيق بالشبكة فقط من أجل:
+The app connects to the network only to:
 
-- جلب المحتوى الأكاديمي المنشور (المراحل، الفصول، المواد، العناصر).
-- جلب المستجدات وإعلانات النشر.
-- فحص إصدارات التحديثات وتنزيلها من داخل التطبيق.
+- Fetch published academic content (stages, semesters, subjects, items).
+- Fetch the updates feed and publishing announcements.
+- Check for app updates and download them inside the app.
 
-## الأذونات
+## Permissions
 
-- **الإشعارات (اختياري):** لإشعارات المستجدات والتحديثات.
-- **الإنترنت:** لجلب المحتوى والتحديثات.
-- لا يستخدم التطبيق الكاميرا أو الميكروفون أو جهات الاتصال أو الموقع.
+- **Notifications (optional):** for updates feed and app update notifications.
+- **Internet:** to fetch content and updates.
+- The app does not use the camera, microphone, contacts, or location.
 
-## روابط خارجية
+## External Links
 
-يحتوي التطبيق على روابط اختيارية مثل قناة CyS4Ever على Telegram؛ فتحها يخضع لسياسات Telegram.
+The app contains optional links such as the CyS4Ever Telegram channel; opening them is subject to Telegram's policies.
 
-## الأمان
+## Security
 
-- التحديثات الرسمية موقّعة رقمياً، ويمكن التحقق من بصماتها عبر [دليل التحقق](VERIFICATION.md).
-- لا يطلب CyKun أبداً كلمات المرور أو رموز التحقق أو بيانات حساب حساسة عبر أي قناة.
+- Official updates are digitally signed, and their checksums can be verified through the [Verification Guide](VERIFICATION.md).
+- CyKun never requests passwords, verification codes, or sensitive account data through any channel.
 
-## التواصل
+## Contact
 
-لأي استفسار حول الخصوصية: قناة CyS4Ever على Telegram — [t.me/cys4ever](https://t.me/cys4ever).
+For any privacy questions: CyS4Ever Telegram channel — [t.me/cys4ever](https://t.me/cys4ever).

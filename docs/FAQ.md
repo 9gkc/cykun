@@ -1,40 +1,40 @@
-# الأسئلة الشائعة — CyKun Reader
+# FAQ — CyKun Reader
 
-### هل أحتاج إلى حساب أو تسجيل دخول؟
-لا. تطبيق القارئ لا يتطلب أي حساب طالب، ولا يوجد تسجيل دخول إطلاقاً. المحتوى الذي ينشره فريق المكتبة يظهر لجميع المستخدمين مباشرة.
+### Do I need an account or sign-in?
+No. The reader app requires no student account and has no sign-in at all. Content published by the library team appears immediately for all users.
 
-### هل التحديث يفقدني بياناتي أو ملفاتي المحفوظة؟
-لا. يُثبَّت التحديث فوق النسخة الحالية، مع الحفاظ على تقدم القراءة والملفات المحفوظة على جهازك وإعداداتك ونسخك الاحتياطية.
+### Will an update erase my data or saved files?
+No. Updates install over the current version and keep your reading progress, files saved on your device, settings, and backups.
 
-### لماذا التحديث إجباري؟
-لأن المحتوى المنشور قد يتغير هيكله أو يحتاج تحسينات ضرورية؛ التحديث الإجباري يضمن أن جميع الطلاب يستخدمون نسخة متوافقة، ويتم عبر التطبيق نفسه دون مغادرته ودون حذف النسخة القديمة.
+### Why are updates mandatory?
+Published content structure may change or need essential improvements; mandatory updates ensure all students use a version compatible with the content. Updates happen inside the app itself without leaving it and without uninstalling the old version.
 
-### هل يمكنني القراءة بدون إنترنت؟
-نعم. يمكنك حفظ ملفات PDF على جهازك من قارئ المحاضرات، ثم قراءتها دون اتصال. كما يحفظ التطبيق آخر صفحة قرأتها ويوفر وضع قراءة ليلية والانتقال المباشر لرقم الصفحة.
+### Can I read without the internet?
+Yes. You can save PDF files to your device from the lecture reader and then read them offline. The app also remembers your last read page and offers a night reading mode and direct page number navigation.
 
-### أين تُحفظ ملفاتي وبياناتي؟
-تبقى على جهازك: ملفات PDF المحفوظة، تقدم القراءة، عمليات البحث الأخيرة، والنسخ الاحتياطية المحلية. لا تُرسل إلى خوادمنا.
+### Where are my files and data stored?
+They stay on your device: saved PDF files, reading progress, recent searches, and local backups. They are not sent to our servers.
 
-### ما هو رمز النسخة الاحتياطية؟
-نص قصير يمثل نسخة احتياطية من بيانات دراستك، يمكنك مشاركته عبر تطبيقات جهازك أو الاحتفاظ به. عند الاستيراد يعرض لك التطبيق معاينة لما سيُضاف قبل التطبيق، دون حذف أي بيانات حالية.
+### What is the backup code?
+It is a short text representing a backup of your study data that you can share through your device apps or keep for yourself. When importing, the app previews what will be added before applying it, without deleting any existing data.
 
-### لماذا لا يوجد الكود المصدري في المستودع؟
-المستودع مخصص لتوزيع تطبيق القارئ للمستخدمين فقط. راجع [نطاق التوزيع](DISTRIBUTION_SCOPE.md).
+### Why is there no source code in this repository?
+This repository is dedicated to distributing the reader app to users only. See [Distribution Scope](DISTRIBUTION_SCOPE.md).
 
-### هل يوجد تطبيق للناشر في هذا المستودع؟
-لا. استوديو الناشر أداة إدارية خاصة بفريق المكتبة ولا تُوزَّع للطلاب.
+### Is the publisher app in this repository?
+No. The publisher studio is an internal admin tool for the library team and is not distributed to students.
 
-### هل التطبيق متوفر على Google Play أو App Store؟
-لا حالياً. التوزيع الرسمي عبر مستودع GitHub هذا ثم التحديث الداخلي، والتطبيق متوفر لأجهزة أندرويد 7.0 فأحدث.
+### Is the app available on Google Play or the App Store?
+Not currently. Official distribution is through this GitHub repository and then in-app updates. The app supports Android 7.0 and newer.
 
-### لماذا يظهر تحذير من Play Protect عند التثبيت؟
-لأن التطبيق يُوزَّع مباشرة خارج Google Play. اضغط «مزيد من التفاصيل» ثم «التثبيت دون فحص»، وتأكد أولاً من مطابقة بصمة SHA-256 عبر [دليل التحقق](VERIFICATION.md).
+### Why does Play Protect warn me during installation?
+Because the app is distributed directly outside Google Play. Tap "More details" then "Install without scanning", and first make sure the SHA-256 matches the [Verification Guide](VERIFICATION.md).
 
-### كيف أعرف أن لدي أحدث إصدار؟
-افتح التطبيق فيتحقق تلقائياً من الخادم؛ وإن وُجد إصدار أحدث تظهر نافذة التحديث مباشرة. كما تعرض الصفحة الرئيسية للمستودع أحدث إصدار وبصمته.
+### How do I know I have the latest version?
+Open the app and it automatically checks the server; if a newer version exists, the update prompt appears immediately. The repository main page also shows the latest version and its checksum.
 
-### كيف أتواصل للدعم؟
-عبر قناة CyS4Ever على Telegram: [t.me/cys4ever](https://t.me/cys4ever).
+### How do I get support?
+Through the CyS4Ever Telegram channel: [t.me/cys4ever](https://t.me/cys4ever).
 
-### هل يوجد إعلانات أو تتبع؟
-لا. لا إعلانات ولا أدوات تتبع ولا جمع بيانات شخصية. راجع [سياسة الخصوصية](PRIVACY.md).
+### Are there ads or tracking?
+No. No ads, no tracking tools, and no personal data collection. See the [Privacy Policy](PRIVACY.md).

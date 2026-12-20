@@ -1,68 +1,68 @@
-# دليل التحقق من ملف CyKun Reader
+# Verification Guide — CyKun Reader
 
-قبل تثبيت التطبيق يُنصح بالتأكد من أن الملف الرسمي لم يُعدَّل. الملف الرسمي للإصدار 1.4.6 هو:
+Before installing the app, it is recommended to confirm that the file is the official, unmodified build. The official file for version 1.4.6 is:
 
-| الخاصية | القيمة |
+| Property | Value |
 | :--- | :--- |
-| اسم الملف | `cykun-reader-1.4.6.apk` |
-| الحجم | 71,341,299 بايت (68.0 ميجابايت) |
-| بصمة SHA-256 للملف | `8377ed75b9776129d840153a2670b1e690ffe6e4ea357cd30951b01040a521c3` |
-| اسم الحزمة | `com.alkarara.kunooze.library_app` |
-| إصدار التطبيق | 1.4.6 (رقم البناء 21) |
+| File name | `cykun-reader-1.4.6.apk` |
+| Size | 71,341,299 bytes (68.0 MB) |
+| File SHA-256 | `8377ed75b9776129d840153a2670b1e690ffe6e4ea357cd30951b01040a521c3` |
+| Package name | `com.alkarara.kunooze.library_app` |
+| App version | 1.4.6 (build 21) |
 
-## 1) التحقق من بصمة الملف
+## 1) Verify the File Checksum
 
-### ويندوز (PowerShell)
+### Windows (PowerShell)
 
 ```powershell
 Get-FileHash .\cykun-reader-1.4.6.apk -Algorithm SHA256
 ```
 
-### ويندوز (موجّه الأوامر)
+### Windows (Command Prompt)
 
 ```bat
 certutil -hashfile cykun-reader-1.4.6.apk SHA256
 ```
 
-### لينكس / ماك
+### Linux / macOS
 
 ```bash
 sha256sum cykun-reader-1.4.6.apk
 ```
 
-### أندرويد
+### Android
 
-استخدم أي تطبيق Terminal (مثل Termux) أو أداة تحقق من البصمة، وقارن الناتج بالقيمة أعلاه حرفاً بحرف.
+Use any Terminal app (such as Termux) or a checksum tool, and compare the output character by character with the value above.
 
-يجب أن تطابق البصمة الناتجة تماماً:
+The resulting checksum must match exactly:
 
 ```text
 8377ed75b9776129d840153a2670b1e690ffe6e4ea357cd30951b01040a521c3
 ```
 
-## 2) التحقق من شهادة التوقيع (متقدم)
+## 2) Verify the Signing Certificate (Advanced)
 
-التطبيق موقّع رسمياً بشهادة الإصدار الخاصة بمكتبة Kunooze.
+The app is officially signed with the Kunooze Library release certificate.
 
-| الحقل | القيمة |
+| Field | Value |
 | :--- | :--- |
-| صاحب الشهادة (DN) | `CN=Kunooze Library, OU=Academic Digital Library, O=Ali Al-Karrar, L=Basra, ST=Basra, C=IQ` |
-| بصمة الشهادة SHA-256 | `d8886da84e1a83c4069ff1c8fc6e0546845da69b30517ef75140aeab0dcab87b` |
-| بصمة الشهادة SHA-1 | `9332d7b4f40cde60322bdb4fc3e0c44a69a61ac4` |
-| بصمة الشهادة MD5 | `910fcc8805158bdec410cb663b0e3d8a` |
+| Certificate subject (DN) | `CN=Kunooze Library, OU=Academic Digital Library, O=Ali Al-Karrar, L=Basra, ST=Basra, C=IQ` |
+| Certificate SHA-256 | `d8886da84e1a83c4069ff1c8fc6e0546845da69b30517ef75140aeab0dcab87b` |
+| Certificate SHA-1 | `9332d7b4f40cde60322bdb4fc3e0c44a69a61ac4` |
+| Certificate MD5 | `910fcc8805158bdec410cb663b0e3d8a` |
 
-باستخدام أدوات Android SDK (مثل `apksigner` من `build-tools`):
+Using Android SDK tools (for example `apksigner` from `build-tools`):
 
 ```bash
 apksigner verify --print-certs cykun-reader-1.4.6.apk
 ```
 
-تأكد من تطابق بصمة SHA-256 للشهادة مع القيمة أعلاه.
+Make sure the certificate SHA-256 matches the value above.
 
-## مصادر التوزيع الرسمية
+## Official Distribution Sources
 
-- هذا المستودع: `apk/cykun-reader-1.4.6.apk`
-- صفحة Releases الرسمية للمستودع.
-- التحديث الداخلي الإجباري من داخل التطبيق.
+- This repository: `apk/cykun-reader-1.4.6.apk`
+- The repository's official Releases page.
+- Mandatory in-app updates from inside the app.
 
-لا تنزّل التطبيق من مصادر أخرى غير معروفة، ولا تشارك أي كلمات مرور أو رموز تحقق مع أي طرف.
+Do not download the app from unknown sources, and never share passwords or verification codes with anyone.

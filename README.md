@@ -4,110 +4,110 @@
 
 # CyKun Reader
 
-**مكتبة أكاديمية عربية لطلاب الأمن السيبراني — تطبيق أندرويد للقراءة دون اتصال**
+**An Arabic academic library for cybersecurity students — an Android app for offline reading**
 
-[![Android](https://img.shields.io/badge/Android-7.0%2B-39BFA7?style=for-the-badge&logo=android&logoColor=white)](#التحميل)
-[![Version](https://img.shields.io/badge/الإصدار-1.4.6-D9A441?style=for-the-badge)](#ما-الجديد-في-146)
-[![Arabic RTL](https://img.shields.io/badge/واجهة-عربية_RTL-14212D?style=for-the-badge)](#أبرز-المزايا)
-[![Offline](https://img.shields.io/badge/قراءة-دون_اتصال-14212D?style=for-the-badge)](#أبرز-المزايا)
-[![In-App Update](https://img.shields.io/badge/تحديث-داخلي_إجباري-14212D?style=for-the-badge)](#التحديث-داخل-التطبيق)
+[![Android](https://img.shields.io/badge/Android-7.0%2B-39BFA7?style=for-the-badge&logo=android&logoColor=white)](#download)
+[![Version](https://img.shields.io/badge/Version-1.4.6-D9A441?style=for-the-badge)](#whats-new-in-146)
+[![Arabic RTL](https://img.shields.io/badge/UI-Arabic_RTL-14212D?style=for-the-badge)](#key-features)
+[![Offline](https://img.shields.io/badge/Reading-Offline-14212D?style=for-the-badge)](#key-features)
+[![In-App Update](https://img.shields.io/badge/Updates-Mandatory_In--App-14212D?style=for-the-badge)](#in-app-updates)
 
 </div>
 
 ---
 
-## التحميل
+## Download
 
 <div align="center">
 
-### [تحميل CyKun Reader 1.4.6 (APK)](apk/cykun-reader-1.4.6.apk)
+### [Download CyKun Reader 1.4.6 (APK)](apk/cykun-reader-1.4.6.apk)
 
-أو من صفحة الإصدارات: [Releases — v1.4.6](../../releases/tag/v1.4.6)
+Or from the Releases page: [Releases — v1.4.6](../../releases/tag/v1.4.6)
 
 </div>
 
 | | |
 | :--- | :--- |
-| **الإصدار** | 1.4.6 (رقم البناء 21) |
-| **حجم الملف** | 68.0 ميجابايت (71,341,299 بايت) |
-| **نظام التشغيل** | أندرويد 7.0 (API 24) أو أحدث |
-| **الحساب** | لا يتطلب أي حساب للطالب — افتح التطبيق وابدأ الدراسة |
-| **بصمة SHA-256** | `8377ed75b9776129d840153a2670b1e690ffe6e4ea357cd30951b01040a521c3` |
+| **Version** | 1.4.6 (build 21) |
+| **File size** | 68.0 MB (71,341,299 bytes) |
+| **Requirements** | Android 7.0 (API 24) or newer |
+| **Account** | No student account required — open the app and start studying |
+| **SHA-256** | `8377ed75b9776129d840153a2670b1e690ffe6e4ea357cd30951b01040a521c3` |
 
-- الملف الرسمي موجود داخل المستودع في المسار [`apk/cykun-reader-1.4.6.apk`](apk/cykun-reader-1.4.6.apk)، ومرفق أيضاً في صفحة [الإصدار v1.4.6](../../releases/tag/v1.4.6) ضمن Releases.
-- بعد التحميل يمكنك التحقق من سلامة الملف عبر [دليل التحقق](docs/VERIFICATION.md).
-- خطوات التثبيت والتحديث الآمن في [دليل التثبيت](docs/INSTALLATION.md).
-- كل تفاصيل الإصدار في [ملاحظات الإصدار](docs/RELEASE_NOTES.md).
+- The official file is stored in this repository at [`apk/cykun-reader-1.4.6.apk`](apk/cykun-reader-1.4.6.apk) and is also attached to the [v1.4.6 release](../../releases/tag/v1.4.6) under Releases.
+- After downloading, verify file integrity using the [Verification Guide](docs/VERIFICATION.md).
+- Installation and safe update steps are in the [Installation Guide](docs/INSTALLATION.md).
+- Full release details are in the [Release Notes](docs/RELEASE_NOTES.md).
 
-> **مهم:** يعتمد التطبيق **التحديث الداخلي الإجباري**؛ عند نشر إصدار جديد سيظهر لك تنزيل التحديث داخل التطبيق مباشرة مع السرعة والوقت المتبقي، دون الحاجة إلى حذف التطبيق أو إعادة تثبيته، ودون فقدان تقدمك في القراءة أو ملفاتك المحفوظة.
+> **Important:** The app uses **mandatory in-app updates**. When a new version is published, the update downloads directly inside the app with live speed and remaining time — no need to uninstall or reinstall, and your reading progress and saved files are preserved.
 
 ---
 
-## ما الجديد في 1.4.6
+## What's New in 1.4.6
 
-- **تحديث إجباري مضمون:** فحص الإصدار مباشرة من الخادم عند فتح التطبيق والعودة إليه، ونافذة تحديث لا يمكن تجاوزها أو إغلاقها بزر الرجوع، ويبدأ التنزيل تلقائياً دون انتظار.
-- **تنزيل أسرع بكثير:** تقسيم الملف إلى 6 أجزاء تُنزَّل بالتوازي مع استكمال تلقائي لكل جزء عند انقطاع الاتصال.
-- **تفاصيل حية أثناء التنزيل:** عرض السرعة الحية والوقت المتبقي التقريبي وحجم التنزيل والنسبة المئوية.
-- **بحث أذكى:** يتجاهل الهمزات والتشكيل، ويحفظ آخر عمليات البحث على جهازك مع إمكانية مسحها.
-- **مكتبة PDF دون اتصال أفضل:** عرض المساحة المستخدمة، حذف جميع الملفات دفعة واحدة، حفظ آخر صفحة قرأتها، الانتقال المباشر لرقم صفحة، ووضع القراءة الليلية.
-- **نسخة احتياطية محلية أقوى:** مشاركة رمز النسخة الاحتياطية عبر تطبيقات جهازك، ومعاينة ما سيُضاف قبل الاستيراد دون حذف أي بيانات.
-- **المستجدات:** تصفية المنشورات بين الكل وغير المقروء.
-- تحسينات استقرار وأداء عامة.
+- **Reliable mandatory update:** the app checks for a new version directly from the server when opened and when resumed; the update dialog cannot be skipped or dismissed with the back button, and the download starts automatically.
+- **Much faster downloads:** the update file is split into 6 parts downloaded in parallel, with automatic resume for each part when the connection drops.
+- **Live download details:** real-time speed, estimated remaining time, download size, and percentage progress.
+- **Smarter search:** ignores hamza and Arabic diacritics, and saves recent searches on your device with the option to clear them.
+- **Better offline PDF library:** shows used storage, deletes all files at once, remembers the last page you read, allows jumping directly to a page number, and adds a night reading mode.
+- **Stronger local backup:** share your backup code through your device apps, and preview what will be added before importing without deleting any existing data.
+- **Updates feed:** filter posts between All and Unread.
+- General stability and performance improvements.
 
 <details>
-<summary>عرض قائمة التغييرات الكاملة</summary>
+<summary>Show full changelog</summary>
 
-- تحديث إجباري مضمون: فحص الإصدار مباشرة من الخادم عند فتح التطبيق والعودة إليه، ونافذة تحديث لا يمكن تجاوزها أو إغلاقها بزر الرجوع، ويبدأ التنزيل تلقائياً دون انتظار.
-- تنزيل أسرع بكثير: تقسيم الملف إلى 6 أجزاء تُنزَّل بالتوازي مع استكمال تلقائي لكل جزء عند انقطاع الاتصال.
-- عرض السرعة الحية والوقت المتبقي التقريبي وحجم التنزيل والنسبة المئوية أثناء التنزيل.
-- بحث أذكى: يتجاهل الهمزات والتشكيل ويحفظ آخر عمليات البحث على جهازك مع إمكانية مسحها.
-- مكتبة PDF دون اتصال أفضل: عرض المساحة المستخدمة وحذف جميع الملفات دفعة واحدة، وحفظ آخر صفحة قرأتها، والانتقال المباشر لرقم صفحة، ووضع القراءة الليلية.
-- نسخة احتياطية محلية أقوى: مشاركة رمز النسخة الاحتياطية عبر تطبيقات جهازك، ومعاينة ما سيُضاف قبل الاستيراد دون حذف أي بيانات.
-- المستجدات: تصفية المنشورات بين الكل وغير المقروء.
-- تحسينات استقرار وأداء عامة.
+- Reliable mandatory update: checks the version directly from the server when the app opens and resumes; an update dialog that cannot be skipped or closed with the back button; download starts automatically without waiting.
+- Much faster download: splits the file into 6 parts downloaded in parallel with automatic resume for each part when the connection drops.
+- Live speed, estimated remaining time, download size, and percentage during download.
+- Smarter search: ignores hamza and diacritics, saves recent searches on your device, and lets you clear them.
+- Better offline PDF library: shows used storage, deletes all saved files at once, remembers the last page read, jumps directly to a page number, and adds night reading mode.
+- Stronger local backup: share the backup code through your device apps, and preview what will be added before importing without deleting any data.
+- Updates feed: filter posts between All and Unread.
+- General stability and performance improvements.
 
 </details>
 
 ---
 
-## أبرز المزايا
+## Key Features
 
-| الميزة | الوصف |
+| Feature | Description |
 | :--- | :--- |
-| **مكتبة الدراسة** | واجهة عربية بالكامل (RTL) تدعم الوضع الليلي والنهاري، تعرض أحدث مرحلة منشورة وإحصاءات المحتوى وزر «أكمل من حيث توقفت». |
-| **الخريطة الأكاديمية** | تنقّل واضح: المرحلة ثم الفصل ثم المادة، مع عدّاد العناصر المنشورة لكل مادة. |
-| **مسار المادة** | محاضرات PDF وملاحظات مرتبة خطوة بخطوة، مع فلاتر سريعة حسب نوع العنصر وتاريخ آخر نشر لكل عنصر. |
-| **قارئ PDF داخلي** | قراءة المحاضرات دون مغادرة التطبيق، وضع قراءة ليلية مريح للعين، حفظ آخر صفحة تلقائياً، والانتقال المباشر إلى رقم الصفحة. |
-| **بحث ذكي** | نتائج فورية عبر كل المحتوى المنشور، يتجاهل الهمزات والتشكيل، ويحفظ عمليات البحث الأخيرة على جهازك. |
-| **المكتبة دون اتصال** | حفظ ملفات PDF على الجهاز، معرفة المساحة المستخدمة بدقة، حذف جميع الملفات دفعة واحدة، والقراءة من دون إنترنت. |
-| **تحديث داخلي إجباري** | تنزيل على 6 أجزاء متوازية مع استكمال تلقائي، عرض السرعة والوقت المتبقي، وتثبيت التحديث فوق النسخة الحالية مع الحفاظ على بياناتك. |
-| **المستجدات** | إعلانات النشر والمنشورات الجديدة، مع تصفية الكل / غير المقروء وتعليم الكل كمقروء. |
-| **نسخ احتياطية محلية** | نسخة احتياطية لبيانات دراستك ومشاركة رمزها عبر تطبيقات جهازك، مع معاينة قبل الاستيراد دون حذف أي بيانات. |
-| **الوضع الليلي** | مظهر داكن مصمم بعناية للقراءة الطويلة. |
+| **Study Library** | Fully Arabic (RTL) interface with light and dark themes, showing the latest published stage, content statistics, and a "Continue where you left off" card. |
+| **Academic Map** | Clear navigation: Stage, then Semester, then Subject, with a count of published items for each subject. |
+| **Subject Path** | PDF lectures and notes ordered step by step, with quick filters by item type and the last published date for each item. |
+| **Built-in PDF Reader** | Read lectures without leaving the app, with an eye-friendly night reading mode, automatic last-page saving, and direct page number navigation. |
+| **Smart Search** | Instant results across all published content, ignoring hamza and diacritics, with recent searches saved on your device. |
+| **Offline Library** | Save PDF files to your device, see exactly how much storage is used, delete all files at once, and read without an internet connection. |
+| **Mandatory In-App Update** | 6-part parallel download with auto-resume, live speed and remaining time, and installation over the current version while preserving your data. |
+| **Updates Feed** | Publishing announcements and new posts, with All / Unread filtering and mark-all-as-read. |
+| **Local Backups** | Back up your study data and share the backup code through your device apps, with a preview before importing that never deletes data. |
+| **Dark Mode** | A carefully designed dark theme for long reading sessions. |
 
 ---
 
-## صور من التطبيق
+## Screenshots
 
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="images/showcase/01-study-library.png"><img src="images/showcase/01-study-library.png" alt="مكتبة الدراسة" width="100%" /></a>
-<b>مكتبة الدراسة</b><br/>أحدث مرحلة، إحصاءات المحتوى، وأكمل القراءة
+<a href="images/showcase/01-study-library.png"><img src="images/showcase/01-study-library.png" alt="Study Library" width="100%" /></a>
+<b>Study Library</b><br/>Latest stage, content stats, and continue reading
 </td>
 <td align="center" width="50%">
-<a href="images/showcase/02-academic-map.png"><img src="images/showcase/02-academic-map.png" alt="الخريطة الأكاديمية" width="100%" /></a>
-<b>الخريطة الأكاديمية</b><br/>المرحلة ثم الفصل ثم المواد
+<a href="images/showcase/02-academic-map.png"><img src="images/showcase/02-academic-map.png" alt="Academic Map" width="100%" /></a>
+<b>Academic Map</b><br/>Stage, then semester, then subjects
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="images/showcase/03-subject-path.png"><img src="images/showcase/03-subject-path.png" alt="مسار المادة" width="100%" /></a>
-<b>مسار المادة</b><br/>محاضرات وملاحظات وفلاتر سريعة
+<a href="images/showcase/03-subject-path.png"><img src="images/showcase/03-subject-path.png" alt="Subject Path" width="100%" /></a>
+<b>Subject Path</b><br/>Lectures and notes with quick filters
 </td>
 <td align="center" width="50%">
-<a href="images/showcase/04-lecture-reader.png"><img src="images/showcase/04-lecture-reader.png" alt="قارئ المحاضرات" width="100%" /></a>
-<b>قارئ المحاضرات</b><br/>قراءة PDF مع وضع ليلي وحفظ الصفحة
+<a href="images/showcase/04-lecture-reader.png"><img src="images/showcase/04-lecture-reader.png" alt="Lecture Reader" width="100%" /></a>
+<b>Lecture Reader</b><br/>PDF reading with night mode and page memory
 </td>
 </tr>
 </table>
@@ -115,142 +115,138 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="images/showcase/05-smart-search.png"><img src="images/showcase/05-smart-search.png" alt="بحث أذكى" width="100%" /></a>
-<b>بحث ذكي</b><br/>نتائج فورية تتجاهل الهمزات والتشكيل
+<a href="images/showcase/05-smart-search.png"><img src="images/showcase/05-smart-search.png" alt="Smarter Search" width="100%" /></a>
+<b>Smarter Search</b><br/>Instant results that ignore hamza and diacritics
 </td>
 <td align="center" width="50%">
-<a href="images/showcase/06-offline-library.png"><img src="images/showcase/06-offline-library.png" alt="المكتبة دون اتصال" width="100%" /></a>
-<b>المكتبة دون اتصال</b><br/>احفظ ملفاتك واعرف المساحة المستخدمة
+<a href="images/showcase/06-offline-library.png"><img src="images/showcase/06-offline-library.png" alt="Offline Library" width="100%" /></a>
+<b>Offline Library</b><br/>Save files and track used storage
 </td>
 </tr>
 </table>
 
 <div align="center">
 
-<a href="images/showcase/07-updates-notifications.png"><img src="images/showcase/07-updates-notifications.png" alt="تحديث إجباري ومستجدات" width="80%" /></a>
+<a href="images/showcase/07-updates-notifications.png"><img src="images/showcase/07-updates-notifications.png" alt="Mandatory Update and Updates Feed" width="80%" /></a>
 
-**تحديث داخلي إجباري ومستجدات** — تنزيل سريع على 6 أجزاء مع إشعارات ذكية
+**Mandatory in-app updates and updates feed** — fast 6-part download with smart notifications
 
 </div>
 
 ---
 
-## كيف تبدأ؟
+## Getting Started
 
-1. **حمّل الملف** [`cykun-reader-1.4.6.apk`](apk/cykun-reader-1.4.6.apk) من هذا المستودع.
-2. **ثبّت التطبيق** على هاتف أندرويد 7.0 أو أحدث (راجع [دليل التثبيت](docs/INSTALLATION.md)).
-3. **افتح CyKun** وتصفّح الخريطة الأكاديمية: المرحلة ثم الفصل ثم المادة.
-4. **افتح أي محاضرة PDF** لقراءتها داخل التطبيق، ويمكنك حفظها على جهازك للقراءة دون اتصال.
+1. **Download** [`cykun-reader-1.4.6.apk`](apk/cykun-reader-1.4.6.apk) from this repository.
+2. **Install the app** on an Android 7.0 or newer phone (see the [Installation Guide](docs/INSTALLATION.md)).
+3. **Open CyKun** and browse the academic map: Stage, then Semester, then Subject.
+4. **Open any PDF lecture** to read it inside the app, or save it to your device for offline reading.
 
-> عند الإصدار الأول يوصى بمنح التطبيق إذن الإشعارات لتلقي إشعارات المستجدات وتحديثات التطبيق.
-
----
-
-## التحديث داخل التطبيق
-
-- يتحقق التطبيق من وجود إصدار جديد **مباشرة من الخادم** عند فتحه وعند العودة إليه.
-- عند توفر تحديث إجباري تظهر نافذة تحديث **لا يمكن تجاوزها أو إغلاقها بزر الرجوع**، ويبدأ التنزيل تلقائياً.
-- يُقسَّم ملف التحديث إلى **6 أجزاء تُنزَّل بالتوازي** مع استكمال تلقائي لكل جزء عند انقطاع الاتصال.
-- تظهر لك **السرعة الحية، الوقت المتبقي التقريبي، حجم التنزيل، والنسبة المئوية** أثناء التنزيل.
-- يُثبَّت الإصدار الجديد **فوق النسخة الحالية** — لا تُحذف بياناتك ولا تقدمك في القراءة ولا ملفاتك المحفوظة.
+> On first launch, granting notification permission is recommended so you receive updates feed and app update notifications.
 
 ---
 
-## التحقق من الملف
+## In-App Updates
 
-| الخاصية | القيمة |
+- The app checks for a new version **directly from the server** when opened and when resumed.
+- When a mandatory update is available, an update dialog appears that **cannot be skipped or dismissed with the back button**, and the download starts automatically.
+- The update file is split into **6 parts downloaded in parallel**, with automatic resume for each part when the connection drops.
+- You see **live speed, estimated remaining time, download size, and percentage** during the download.
+- The new version installs **over the current version** — your data, reading progress, and saved files are not deleted.
+
+---
+
+## File Verification
+
+| Property | Value |
 | :--- | :--- |
-| بصمة ملف APK (SHA-256) | `8377ed75b9776129d840153a2670b1e690ffe6e4ea357cd30951b01040a521c3` |
-| بصمة شهادة التوقيع (SHA-256) | `d8886da84e1a83c4069ff1c8fc6e0546845da69b30517ef75140aeab0dcab87b` |
-| اسم الحزمة | `com.alkarara.kunooze.library_app` |
-| جهة الإصدار | Kunooze Library — Ali Al-Karrar |
+| APK SHA-256 | `8377ed75b9776129d840153a2670b1e690ffe6e4ea357cd30951b01040a521c3` |
+| Signing certificate SHA-256 | `d8886da84e1a83c4069ff1c8fc6e0546845da69b30517ef75140aeab0dcab87b` |
+| Package name | `com.alkarara.kunooze.library_app` |
+| Publisher | Kunooze Library — Ali Al-Karrar |
 
-- **ويندوز (PowerShell):** `Get-FileHash .\cykun-reader-1.4.6.apk -Algorithm SHA256`
-- **لينكس / ماك:** `sha256sum cykun-reader-1.4.6.apk`
-- **أندرويد:** عبر تطبيق Terminal أو أي أداة تحقق من البصمة.
+- **Windows (PowerShell):** `Get-FileHash .\cykun-reader-1.4.6.apk -Algorithm SHA256`
+- **Linux / macOS:** `sha256sum cykun-reader-1.4.6.apk`
+- **Android:** use a Terminal app or any checksum tool.
 
-الطريقة الكاملة (بما فيها التحقق من شهادة التوقيع) في [دليل التحقق](docs/VERIFICATION.md).
-
----
-
-## الأسئلة الشائعة
-
-<details>
-<summary><b>هل أحتاج إلى حساب أو تسجيل دخول؟</b></summary>
-<br/>
-لا. تطبيق القارئ لا يتطلب أي حساب طالب؛ المحتوى المنشور من الاستوديو يظهر للجميع مباشرة.
-</details>
-
-<details>
-<summary><b>هل يفقد التحديث بياناتي أو ملفاتي المحفوظة؟</b></summary>
-<br/>
-لا. يُثبَّت التحديث فوق النسخة الحالية مع الحفاظ على تقدم القراءة والملفات المحفوظة وإعداداتك.
-</details>
-
-<details>
-<summary><b>هل يمكنني القراءة بدون إنترنت؟</b></summary>
-<br/>
-نعم، بعد حفظ ملف PDF على جهازك يمكنك قراءته دون اتصال مع حفظ آخر صفحة والوضع الليلي.
-</details>
-
-<details>
-<summary><b>لماذا لا يوجد الكود المصدري في المستودع؟</b></summary>
-<br/>
-هذا المستودع مخصص لنشر تطبيق القارئ فقط: ملف APK الرسمي، دليل التثبيت والتحقق، الصور، وملاحظات الإصدار. راجع <a href="docs/DISTRIBUTION_SCOPE.md">نطاق التوزيع</a>.
-</details>
-
-<details>
-<summary><b>هل التطبيق متوفر على Google Play؟</b></summary>
-<br/>
-لا حالياً. التوزيع الرسمي يتم عبر هذا المستودع ثم التحديث الداخلي داخل التطبيق.
-</details>
-
-المزيد في [الأسئلة الشائعة](docs/FAQ.md).
+Full instructions (including signing certificate verification) are in the [Verification Guide](docs/VERIFICATION.md).
 
 ---
 
-## الخصوصية
+## FAQ
 
-- **لا حساب طالب ولا جمع بيانات شخصية.**
-- تقدم القراءة والملفات المحفوظة والنسخ الاحتياطية تبقى على جهازك.
-- لا إعلانات ولا أدوات تتبع.
-- لا يطلب CyKun أبداً كلمات المرور أو رموز التحقق أو بيانات حساب حساسة عبر قنوات المجتمع.
+<details>
+<summary><b>Do I need an account or sign-in?</b></summary>
+<br/>
+No. The reader app requires no student account; content published from the studio is immediately visible to everyone.
+</details>
 
-التفاصيل في [سياسة الخصوصية](docs/PRIVACY.md).
+<details>
+<summary><b>Will an update erase my data or saved files?</b></summary>
+<br/>
+No. Updates install over the current version and keep your reading progress, saved files, and settings.
+</details>
+
+<details>
+<summary><b>Can I read without the internet?</b></summary>
+<br/>
+Yes. Once a PDF is saved to your device, you can read it offline with last-page memory and night mode.
+</details>
+
+<details>
+<summary><b>Why is there no source code in this repository?</b></summary>
+<br/>
+This repository is dedicated to distributing the reader app only: the official APK, installation and verification guides, images, and release notes. See <a href="docs/DISTRIBUTION_SCOPE.md">Distribution Scope</a>.
+</details>
+
+<details>
+<summary><b>Is the app available on Google Play?</b></summary>
+<br/>
+Not currently. Official distribution happens through this repository and then through in-app updates.
+</details>
+
+More in the [FAQ](docs/FAQ.md).
 
 ---
 
-## المجتمع والتواصل
+## Privacy
 
-| القناة | الرابط |
+- **No student account and no personal data collection.**
+- Reading progress, saved files, and backups stay on your device.
+- No ads and no tracking tools.
+- CyKun never asks for passwords, verification codes, or sensitive account data through community channels.
+
+See the [Privacy Policy](docs/PRIVACY.md) for details.
+
+---
+
+## Community
+
+| Channel | Link |
 | :--- | :--- |
-| قناة CyS4Ever على Telegram | [t.me/cys4ever](https://t.me/cys4ever) |
-| المطوّر | [LinkedIn — 9gkc](https://www.linkedin.com/in/9gkc/) |
+| CyS4Ever Telegram channel | [t.me/cys4ever](https://t.me/cys4ever) |
+| Developer | [LinkedIn — 9gkc](https://www.linkedin.com/in/9gkc/) |
 
 ---
 
-## نطاق المستودع
+## Repository Scope
 
-هذا المستودع **للقارئ فقط** (CyKun Reader). يشمل التوزيع الرسمي:
+This repository is **for the reader app only** (CyKun Reader). Official distribution includes:
 
-- ملف APK الرسمي للقارئ مع بصمة التحقق.
-- أدلة التثبيت والتحقق والأسئلة الشائعة وملاحظات الإصدار.
-- صور تعريفية من داخل التطبيق.
+- The official reader APK with its verification checksum.
+- Installation, verification, FAQ, and release notes documentation.
+- Showcase images taken from inside the app.
 
-ولا يشمل: الكود المصدري، تطبيق الاستوديو للناشر، بيانات الاعتماد أو مفاتيح التوقيع، المحتوى غير المنشور، أو أي بيانات طلاب.
+It does not include: source code, the publisher studio app, credentials or signing keys, unpublished content, or any student data.
 
-راجع [نطاق التوزيع](docs/DISTRIBUTION_SCOPE.md) للمزيد.
+See [Distribution Scope](docs/DISTRIBUTION_SCOPE.md) for details.
 
 ---
 
 <div align="center">
 
-**CyKun Reader** — رفيقك في رحلة الأمن السيبراني
+**CyKun Reader** — your companion for the cybersecurity journey
 
-[التحميل](#التحميل) · [ملاحظات الإصدار](docs/RELEASE_NOTES.md) · [التثبيت](docs/INSTALLATION.md) · [التحقق](docs/VERIFICATION.md) · [التغييرات](CHANGELOG.md)
+[Download](#download) · [Release Notes](docs/RELEASE_NOTES.md) · [Installation](docs/INSTALLATION.md) · [Verification](docs/VERIFICATION.md) · [Changelog](CHANGELOG.md)
 
 </div>
-
----
-
-<sub>**In English:** CyKun Reader (Cyber Kunooze) is an Arabic-first, RTL Android academic library for cybersecurity students. Download the official APK [`cykun-reader-1.4.6.apk`](apk/cykun-reader-1.4.6.apk) (Android 7.0+, no account required), verify its SHA-256, and enjoy offline PDF reading with built-in mandatory in-app updates. This repository distributes the reader app only — no source code is published here.</sub>

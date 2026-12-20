@@ -1,52 +1,52 @@
-# سجل التغييرات — CyKun Reader
+# Changelog — CyKun Reader
 
-يوثّق هذا الملف الإصدارات المنشورة من تطبيق القارئ **CyKun Reader**.
+This file documents the published releases of the **CyKun Reader** app.
 
-## [1.4.6] — 2026-12-20 (رقم البناء 21)
+## [1.4.6] — 2026-12-20 (build 21)
 
-الملف: [`apk/cykun-reader-1.4.6.apk`](../apk/cykun-reader-1.4.6.apk) — الحجم: 71,341,299 بايت —
+File: [`apk/cykun-reader-1.4.6.apk`](../apk/cykun-reader-1.4.6.apk) — Size: 71,341,299 bytes —
 SHA-256: `8377ed75b9776129d840153a2670b1e690ffe6e4ea357cd30951b01040a521c3`
 
-### التحديث الإجباري والتنزيل
+### Mandatory Update and Downloads
 
-- فحص الإصدار مباشرة من الخادم عند فتح التطبيق والعودة إليه.
-- نافذة تحديث إجبارية لا يمكن تجاوزها أو إغلاقها بزر الرجوع، ويبدأ التنزيل تلقائياً دون انتظار.
-- تقسيم ملف التحديث إلى 6 أجزاء تُنزَّل بالتوازي مع استكمال تلقائي لكل جزء عند انقطاع الاتصال.
-- عرض السرعة الحية والوقت المتبقي التقريبي وحجم التنزيل والنسبة المئوية أثناء التنزيل.
-- التثبيت فوق النسخة الحالية مع الحفاظ على بيانات المستخدم وتقدم القراءة.
+- Checks the version directly from the server when the app opens and resumes.
+- Mandatory update dialog that cannot be skipped or dismissed with the back button; the download starts automatically without waiting.
+- Splits the update file into 6 parts downloaded in parallel, with automatic resume for each part when the connection drops.
+- Live download speed, estimated remaining time, download size, and percentage progress.
+- Installs over the current version while preserving user data and reading progress.
 
-### البحث
+### Search
 
-- بحث أذكى يتجاهل الهمزات والتشكيل.
-- حفظ آخر عمليات البحث على الجهاز مع إمكانية مسحها.
+- Smarter search that ignores hamza and Arabic diacritics.
+- Saves recent searches on the device with the option to clear them.
 
-### المكتبة دون اتصال وقارئ PDF
+### Offline Library and PDF Reader
 
-- عرض المساحة المستخدمة لملفات PDF المحفوظة.
-- حذف جميع الملفات المحفوظة دفعة واحدة.
-- حفظ آخر صفحة قرأتها تلقائياً.
-- الانتقال المباشر إلى رقم الصفحة.
-- وضع القراءة الليلية المريح للعين.
+- Shows used storage for saved PDF files.
+- Deletes all saved files at once.
+- Automatically remembers the last page you read.
+- Jump directly to a page number.
+- Eye-friendly night reading mode.
 
-### النسخ الاحتياطية
+### Backups
 
-- مشاركة رمز النسخة الاحتياطية عبر تطبيقات جهازك.
-- معاينة ما سيُضاف قبل الاستيراد دون حذف أي بيانات.
+- Share the backup code through your device apps.
+- Preview what will be added before importing without deleting any data.
 
-### المستجدات
+### Updates Feed
 
-- تصفية المنشورات بين «الكل» و«غير المقروء».
-- تعليم الكل كمقروء.
+- Filter posts between "All" and "Unread".
+- Mark all as read.
 
-### تحسينات عامة
+### General Improvements
 
-- تحسينات استقرار وأداء عامة.
+- General stability and performance improvements.
 
 ---
 
-## [1.0.0] — أول إصدار عام
+## [1.0.0] — First Public Release
 
-- أول نشر عام لتطبيق CyKun Reader عبر GitHub Releases (الملف: `CyKun-1.0.0.apk`).
-- مكتبة أكاديمية عربية لطلاب الأمن السيبراني: الخريطة الأكاديمية، مسار المادة، وقارئ ملفات PDF.
+- First public release of CyKun Reader on GitHub Releases (asset: `CyKun-1.0.0.apk`).
+- An Arabic academic library for cybersecurity students: academic map, subject path, and PDF reader.
 
-> **ملاحظة:** الإصدارات الداخلية بين 1.0.0 و1.4.6 وزّعت عبر التحديث الداخلي الإجباري داخل التطبيق، ولا يُنشر الكود المصدري لأي إصدار في هذا المستودع.
+> **Note:** Internal releases between 1.0.0 and 1.4.6 were delivered through mandatory in-app updates, and no source code is published for any version in this repository.
