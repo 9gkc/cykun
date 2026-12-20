@@ -1,17 +1,68 @@
-# Verify a CyKun Reader Download
+# دليل التحقق من ملف CyKun Reader
 
-Every official release lists the APK file name and its SHA-256 checksum. Download only from the [official CyKun Releases page](https://github.com/9gkc/cykun/releases) when a verified Reader build is listed, then compare the checksum shown on that release page with the file you downloaded.
+قبل تثبيت التطبيق يُنصح بالتأكد من أن الملف الرسمي لم يُعدَّل. الملف الرسمي للإصدار 1.4.6 هو:
 
-On a computer with a SHA-256 utility, run:
+| الخاصية | القيمة |
+| :--- | :--- |
+| اسم الملف | `cykun-reader-1.4.6.apk` |
+| الحجم | 71,341,299 بايت (68.0 ميجابايت) |
+| بصمة SHA-256 للملف | `8377ed75b9776129d840153a2670b1e690ffe6e4ea357cd30951b01040a521c3` |
+| اسم الحزمة | `com.alkarara.kunooze.library_app` |
+| إصدار التطبيق | 1.4.6 (رقم البناء 21) |
 
-```text
-sha256sum <downloaded-apk-file>
+## 1) التحقق من بصمة الملف
+
+### ويندوز (PowerShell)
+
+```powershell
+Get-FileHash .\cykun-reader-1.4.6.apk -Algorithm SHA256
 ```
 
-The output must exactly match the checksum published beside the same APK asset. If it does not match, delete the download and obtain it again from the official release page.
+### ويندوز (موجّه الأوامر)
 
-Android also verifies the app signature during installation and updates.[1]
+```bat
+certutil -hashfile cykun-reader-1.4.6.apk SHA256
+```
 
-## Reference
+### لينكس / ماك
 
-[1] [Android Open Source Project — APK signing](https://source.android.com/docs/security/features/apksigning)
+```bash
+sha256sum cykun-reader-1.4.6.apk
+```
+
+### أندرويد
+
+استخدم أي تطبيق Terminal (مثل Termux) أو أداة تحقق من البصمة، وقارن الناتج بالقيمة أعلاه حرفاً بحرف.
+
+يجب أن تطابق البصمة الناتجة تماماً:
+
+```text
+8377ed75b9776129d840153a2670b1e690ffe6e4ea357cd30951b01040a521c3
+```
+
+## 2) التحقق من شهادة التوقيع (متقدم)
+
+التطبيق موقّع رسمياً بشهادة الإصدار الخاصة بمكتبة Kunooze.
+
+| الحقل | القيمة |
+| :--- | :--- |
+| صاحب الشهادة (DN) | `CN=Kunooze Library, OU=Academic Digital Library, O=Ali Al-Karrar, L=Basra, ST=Basra, C=IQ` |
+| بصمة الشهادة SHA-256 | `d8886da84e1a83c4069ff1c8fc6e0546845da69b30517ef75140aeab0dcab87b` |
+| بصمة الشهادة SHA-1 | `9332d7b4f40cde60322bdb4fc3e0c44a69a61ac4` |
+| بصمة الشهادة MD5 | `910fcc8805158bdec410cb663b0e3d8a` |
+
+باستخدام أدوات Android SDK (مثل `apksigner` من `build-tools`):
+
+```bash
+apksigner verify --print-certs cykun-reader-1.4.6.apk
+```
+
+تأكد من تطابق بصمة SHA-256 للشهادة مع القيمة أعلاه.
+
+## مصادر التوزيع الرسمية
+
+- هذا المستودع: `apk/cykun-reader-1.4.6.apk`
+- صفحة Releases الرسمية للمستودع.
+- التحديث الداخلي الإجباري من داخل التطبيق.
+
+لا تنزّل التطبيق من مصادر أخرى غير معروفة، ولا تشارك أي كلمات مرور أو رموز تحقق مع أي طرف.

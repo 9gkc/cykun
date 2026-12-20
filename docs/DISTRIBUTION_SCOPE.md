@@ -1,12 +1,33 @@
-# Public Distribution Scope
+# نطاق التوزيع — مستودع CyKun Reader
 
-This public repository is the student-facing home of **CyKun Reader** for Android.
+هذا المستودع مخصص **لنشر تطبيق القارئ CyKun Reader فقط**، ولا يحتوي على الكود المصدري للمشروع.
 
-| Included | Not included |
-|---|---|
-| Official Reader release links | Management applications or workflows |
-| Installation and verification guidance | Credentials, configuration records, or signing material |
-| Public Reader showcase images | Implementation files or unpublished academic content |
-| Official public community links | Internal operational documentation |
+## ما يشمله المستودع
 
-The [Releases page](https://github.com/9gkc/cykun/releases) is the authoritative source for Reader downloads when a verified build is available.
+| العنصر | الوصف |
+| :--- | :--- |
+| ملف APK الرسمي للقارئ | [`apk/cykun-reader-1.4.6.apk`](../apk/cykun-reader-1.4.6.apk) — الملف الموقّع الرسمي للإصدار الحالي |
+| دليل التثبيت | [INSTALLATION.md](INSTALLATION.md) — خطوات التثبيت والتحديث الآمن وحل المشاكل الشائعة |
+| دليل التحقق | [VERIFICATION.md](VERIFICATION.md) — بصمات الملف وشهادة التوقيع وطرق التحقق |
+| ملاحظات الإصدار | [RELEASE_NOTES.md](RELEASE_NOTES.md) و [CHANGELOG.md](../CHANGELOG.md) |
+| الأسئلة الشائعة | [FAQ.md](FAQ.md) |
+| سياسة الخصوصية | [PRIVACY.md](PRIVACY.md) |
+| صور تعريفية | صور من واجهة التطبيق الفعلية داخل `images/` |
+| روابط المجتمع | قناة CyS4Ever على Telegram وحساب المطوّر |
+
+## ما لا يشمله المستودع
+
+| العنصر | السبب |
+| :--- | :--- |
+| الكود المصدري لتطبيق القارئ | غير منشور؛ المستودع للتوزيع فقط |
+| تطبيق الاستوديو للناشر وأدوات الإدارة | خاص بالإدارة والنشر ولا يُوزَّع للطلاب |
+| بيانات الاعتماد والإعدادات ومفاتيح التوقيع | سرية ولا تُنشر إطلاقاً |
+| المحتوى التعليمي غير المنشور | يُدار من استوديو الناشر ولا يُدرج هنا |
+| بيانات الطلاب أو أي بيانات شخصية | لا يجمعها تطبيق القارئ أصلاً |
+| إصدارات APK القديمة | تُستبدل بالنسخة الحالية داخل المستودع، وتبقى الإصدارات السابقة في صفحة Releases |
+
+## ملاحظات
+
+- التحديثات تُوزَّع داخلياً وبشكل إجباري من خلال التطبيق نفسه؛ لا حاجة لتنزيل يدوي عند صدور إصدار جديد.
+- عند نشر نسخة جديدة تُحدَّث النسخة داخل `apk/` ويُضاف الإصدار الجديد إلى [سجل التغييرات](../CHANGELOG.md) و[ملاحظات الإصدار](RELEASE_NOTES.md).
+- أي طلب لتعديل المحتوى أو نشر مواد جديدة يتم عبر استوديو الناشر الرسمي فقط.

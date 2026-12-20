@@ -1,24 +1,43 @@
-# Install CyKun Reader
+# دليل التثبيت — CyKun Reader
 
-CyKun Reader is distributed for Android through the [official Releases page](https://github.com/9gkc/cykun/releases) when a verified Reader build is listed.
+## المتطلبات
 
-## Install
+- هاتف أو جهاز أندرويد بنظام **7.0 (API 24) أو أحدث**.
+- مساحة فارغة كافية (يُنصح بترك 150 ميجابايت على الأقل).
+- اتصال بالإنترنت عند أول تشغيل لتحميل المحتوى المنشور؛ وبعد حفظ ملف PDF يمكنك القراءة دون اتصال.
 
-1. Download the Reader APK from the official release page.
-2. Open the downloaded file on your Android device.
-3. If Android requests permission for the download source, review the prompt and allow installation only when the file came from the official CyKun release.
-4. Open **CyKun** while connected to the internet, then select your academic stage and semester.
+## خطوات التثبيت لأول مرة
 
-## Update safely
+1. حمّل ملف [`cykun-reader-1.4.6.apk`](../apk/cykun-reader-1.4.6.apk) من هذا المستودع.
+2. بعد اكتمال التحميل افتح الملف من إشعار التحميل أو من تطبيق «الملفات».
+3. إذا ظهرت رسالة تطلب السماح بتثبيت تطبيقات من مصدر غير معروف، اسمح للمتصفح أو مدير الملفات بذلك من الإعدادات ثم عد وأعد المحاولة.
+4. قد يعرض Google Play Protect رسالة «فحص التطبيق مُوصى به»:
+   - اضغط **مزيد من التفاصيل**.
+   - ثم اختر **التثبيت دون فحص**.
+5. اضغط **تثبيت** وانتظر حتى يكتمل.
+6. افتح تطبيق **CyKun**، ووافق على إذن الإشعارات (مُوصى به لاستقبال المستجدات وإشعارات التحديث).
 
-Install an update directly over an existing official CyKun installation whenever Android offers **Update**. This preserves the installed app's local preferences.
+بعد التحقق من بصمة الملف (اختياري لكن مُوصى به) ستتأكد أن النسخة سليمة — راجع [دليل التحقق](VERIFICATION.md).
 
-If Android does not offer an update, confirm that the installed app was downloaded from an official CyKun release before removing anything. A package signed by a different identity is a separate application and cannot replace the official installation.
+## التحديث الآمن (دون فقدان البيانات)
 
-## Need help?
+- عند توفر إصدار جديد يظهر داخل التطبيق إشعار تحديث إجباري لا يمكن تجاوزه.
+- اترك التنزيل يكتمل؛ يُعرض لك السرعة والوقت المتبقي والنسبة المئوية.
+- اضغط **تحديث** عند ظهور نافذة مثبّت الحزم من أندرويد، ثم أكمل أي رسالة من Play Protect بنفس الطريقة أعلاه.
+- يُثبَّت الإصدار الجديد **فوق النسخة القديمة**؛ لا تحذف التطبيق يدوياً، فلا حاجة لذلك ولا تُفقد تقدمك في القراءة أو ملفات PDF المحفوظة أو إعداداتك.
+- لا يمكن تخطي التحديث الإجباري؛ يضمن ذلك حصول جميع الطلاب على نسخة متوافقة مع المحتوى المنشور.
 
-Use the official CyS4Ever channel at [t.me/cys4ever](https://t.me/cys4ever). Never send passwords, verification codes, or sensitive account information through community channels.
+## مشاكل شائعة
 
-## Reference
+| المشكلة | الحل |
+| :--- | :--- |
+| «التطبيق لم يُثبَّت» | تأكد من عدم وجود نسخة أقدم من مصدر آخر بنفس اسم الحزمة، ومن توفر المساحة الكافية. |
+| إيقاف التثبيت من Play Protect | اضغط «مزيد من التفاصيل» ثم «التثبيت دون فحص». |
+| التنزيل يتوقف عند انقطاع الإنترنت | أعد الاتصال وسيستكمل التطبيق الأجزاء تلقائياً. |
+| المحتوى لا يظهر عند أول تشغيل | تحقق من اتصال الإنترنت ثم أعد فتح التطبيق. |
+| رسالة «تطبيق قديم» أو نافذة تحديث تظهر دائماً | أكمل تنزيل التحديث وتثبيته حتى النهاية. |
 
-[Android Help — Download and install Android apps](https://support.google.com/android/answer/9450271)
+## الدعم
+
+- قناة CyS4Ever على Telegram: [t.me/cys4ever](https://t.me/cys4ever)
+- صفحة [Releases](../../releases) لأحدث إصدار.

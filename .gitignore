@@ -1,6 +1,6 @@
-# APK files are distributed exclusively as GitHub Release assets, never committed to Git.
+# Official reader APK is committed under apk/, older binaries are never tracked.
 *.apk
-
-# Local verification and operating-system files.
+!apk/cykun-reader-*.apk
 *.log
 .DS_Store
+Thumbs.db
